@@ -1,143 +1,48 @@
-<div align="center">
+<h1 align="center">Hi, I'm Kushagra 👋</h1>
 
-# Hi, I'm Kushagra
+<p align="center">
+  <b>Backend Engineering · Distributed Systems · Applied AI</b>
+</p>
 
-### Backend Engineering • Distributed Systems • Applied AI
+<p align="center">
+  Computer Engineering student building scalable backends and AI-powered applications,<br/>
+  and digging into how real-world systems work under the hood.
+</p>
 
-I enjoy building scalable software systems, experimenting with AI-powered applications, and understanding how real-world systems work under the hood.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kushagra%20Kumar-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/kushagra-kumar-0046962a0)
-[![GitHub](https://img.shields.io/badge/GitHub-KushK05-181717?style=flat&logo=github)](https://github.com/KushK05)
-
-</div>
+<p align="center">
+  <a href="https://linkedin.com/in/kushagra-kumar-0046962a0"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/KushK05"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" /></a>
+</p>
 
 ---
 
-## About Me
+### 🔭 Right now
 
-- Computer Engineering student
-- Interested in backend engineering and distributed systems
-- Exploring Agentic AI, RAG, LLM applications, and system design
-- Enjoy working on challenging engineering and algorithmic problems
-- Currently focused on building reliable, scalable, and production-oriented systems
+- Building **[2DManim](https://github.com/KushK05/2DManim)**, a distributed platform that turns prompts into rendered math animations
+- Exploring agentic AI, RAG, and production-grade LLM applications
+- Going deeper on distributed systems, async processing, and system design
 
----
-
-## Tech Stack
-
-### Languages
+### 🛠️ Tools I use
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,ts,js,java,c" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,ts,java,nodejs,nestjs,express,postgres,mongodb,redis,docker,linux,react,tailwind&perline=14" />
 </p>
 
-### Backend & Infrastructure
+<sub>Also: LangChain · LangGraph · RAG · AI Agents · Supabase</sub>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,docker,linux,git" />
-</p>
+### 🚀 Featured project
 
-### Databases
+**[2DManim](https://github.com/KushK05/2DManim)**: prompt in, rendered Manim animation out. A job queue (Redis + BullMQ) fans render work out to Dockerized Manim/FFmpeg workers.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase" />
-</p>
-
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css" />
-</p>
-
-### AI & Systems
-
-`Agentic AI` • `RAG` • `LLM Applications` • `LangChain` • `LangGraph` • `Distributed Systems` • `System Design`
-
----
-
-## What I'm Interested In
-
-```text
-Backend Engineering
-├── API Design
-├── Distributed Systems
-├── Asynchronous Processing
-├── Databases & Caching
-└── Scalable Architecture
-
-Applied AI
-├── AI Agents
-├── Retrieval-Augmented Generation
-├── LLM Applications
-└── AI-powered Developer Tools
-
-Computer Science
-├── Data Structures & Algorithms
-├── Operating Systems
-├── System Design
-└── Computer Networks
-```
-
----
-
-## Featured Project
-
-### 2DManim
-
-A distributed AI-powered animation generation platform that converts prompts into rendered mathematical animations.
-
-**Built with:**  
 `React` `Node.js` `MongoDB` `Redis` `BullMQ` `Docker` `Manim` `FFmpeg`
 
-[View Repository](https://github.com/KushK05/2DManim)
+### 📊 Stats
+
+<p>
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=KushK05&show_icons=true&hide_border=true&hide_title=true&rank_icon=github" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KushK05&layout=compact&hide_border=true" />
+</p>
 
 ---
 
-## GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=KushK05&show_icons=true&hide_border=true&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KushK05&layout=compact&hide_border=true" />
-
-</div>
-
----
-
-## GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=KushK05&hide_border=true" />
-
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KushK05&hide_border=true" />
-
-</div>
-
----
-
-## Currently Exploring
-
-- Distributed system design
-- Backend architecture
-- Agentic AI systems
-- Production-grade LLM applications
-- Scalable asynchronous processing
-- Cloud and infrastructure engineering
-
----
-
-<div align="center">
-
-### Build. Break. Understand. Improve.
-
-</div>
+<p align="center"><i>Build. Break. Understand. Improve.</i></p>
